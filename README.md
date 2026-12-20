@@ -1,71 +1,54 @@
 # Common-Sense-AI
 
+**Common-Sense-AI (Special Sense AI)** is a neuro-symbolic causal reasoning framework built by **Roshan Kumar Sah** (`@Roshan8005`) for medical imaging, clinical safety, and high-stakes AI decision systems.
+
 [![CI Status](https://github.com/Roshan8005/Common-Sense-AI/actions/workflows/ci.yml/badge.svg)](https://github.com/Roshan8005/Common-Sense-AI/actions)
 [![Security Scan](https://github.com/Roshan8005/Common-Sense-AI/actions/workflows/security.yml/badge.svg)](https://github.com/Roshan8005/Common-Sense-AI/actions)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-## 📖 Overview
+## Overview
 
-[Add 2-3 sentences describing the project]
+Built by **Roshan Kumar Sah** ([@Roshan8005](https://github.com/Roshan8005)) — Bengaluru, India.
 
-## ✨ Features
+Unlike standard LLMs that rely purely on statistical token prediction, the **Special Sense** framework prototypes a three-tier neuro-symbolic logic gate:
 
-- Feature 1
-- Feature 2
-- Feature 3
+- **Manas Layer:** Multi-modal perception (DICOM / Image / Text).
+- **Buddhi-Gate:** Symbolic discernment layer applying causal rules to prevent hallucinations.
+- **Chitta-Store:** Structured knowledge base of real-world scenarios and safety protocols.
 
-## 🚀 Quick Start
-
-### Installation
-
-`ash
-# Python
-pip install -r requirements.txt
-
-# TypeScript
-npm install
-`
+## Quick Start
 
 ### Basic Usage
 
-`python
-# Python example
-import Common-Sense-AI
-# Add usage example
-`
+```python
+from special_sense_logic import SpecialSenseAI
 
-`	ypescript
-// TypeScript example
-import { Common-Sense-AI } from 'Common-Sense-AI';
-// Add usage example
-`
+engine = SpecialSenseAI()
+print(engine.buddhi_gate("ball_in_street"))
+```
 
-## 📚 Documentation
+### Testing
 
-Full documentation: https://roshan8005.github.io/Common-Sense-AI
+```bash
+pytest
+```
 
-## 🧪 Testing
+## Contributing
 
-`ash
-# Python
-pytest --cov=.
+See [CONTRIBUTING.md](CONTRIBUTING.md).
 
-# TypeScript
-npm test
-`
-
-## 🤝 Contributing
-
-See [CONTRIBUTING.md](CONTRIBUTING.md)
-
-## 📄 License
+## License
 
 MIT © 2026 Roshan Kumar Sah
 
-## 🔒 Security
+## Security
 
-For security issues, see [SECURITY.md](SECURITY.md)
+For security issues, see [SECURITY.md](SECURITY.md).
 
-## ⭐ Star History
+## Author
 
-[![Star History Chart](https://api.star-history.com/svg?repos=Roshan8005/Common-Sense-AI&type=Date)](https://star-history.com/#Roshan8005/Common-Sense-AI&Date)
+Built by **Roshan Kumar Sah** ([@Roshan8005](https://github.com/Roshan8005)) — Bengaluru, India
+
+- **GitHub:** [https://github.com/Roshan8005](https://github.com/Roshan8005)
+- **Portfolio:** [https://roshan8005.github.io](https://roshan8005.github.io)
+- **LinkedIn:** [https://www.linkedin.com/in/roshan-sah-4b1372237/](https://www.linkedin.com/in/roshan-sah-4b1372237/)
