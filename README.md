@@ -1,3 +1,5 @@
+> **Archived & Merged:** This repository has been merged into [SPECIAL-SENSE-AI](https://github.com/Roshan8005/SPECIAL-SENSE-AI) (`backend/reasoning/`). Please follow active development there.
+
 # Common-Sense-AI
 
 Neuro-symbolic causal reasoning framework (Special Sense AI) combining multi-modal perception, symbolic discernment, and structured safety knowledge for high-stakes systems.
